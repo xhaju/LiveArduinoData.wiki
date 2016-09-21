@@ -1,0 +1,4 @@
+- [Speed of Analog Read](https://forum.arduino.cc/index.php?topic=137635.0) in the arduino forums
+- [Playing with analog-to-digital converter on Arduino Due](http://nicecircuits.com/playing-with-analog-to-digital-converter-on-arduino-due/)
+- A general view on [clock optimisation](http://www.analog.com/library/analogDialogue/archives/42-02/clock_optimization.html)
+- [Handshake] (http://josephmr.com/talking-to-arduino-with-python/)
